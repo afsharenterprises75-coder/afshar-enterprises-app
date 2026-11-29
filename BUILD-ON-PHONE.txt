@@ -1,0 +1,15 @@
+AFSHAR ENTERPRISES - CLOUD APK BUILD
+
+This project is a DEMO storefront wrapper. It is not production-ready: its current demo admin/products/orders use browser localStorage and are not shared between devices. Do not take real customer payments/orders until a secure backend is integrated and tested.
+
+Phone-only build route:
+1. Create/sign in to a GitHub account in Chrome.
+2. Create a NEW private repository named afshar-enterprises-app.
+3. Upload the CONTENTS of this folder to the repository root (including the hidden .github folder and package.json). Do not upload the outer ZIP as a single file.
+4. Commit the files to the main branch.
+5. Open the repository's Actions tab; allow GitHub Actions if prompted.
+6. Select "Build Android APK" and press "Run workflow" (or wait for the push build).
+7. Open the completed workflow run, scroll to Artifacts, and download afshar-enterprises-debug-apk.
+8. Extract the artifact ZIP; install app-debug.apk on Android. Allow Chrome/Files to install unknown apps if Android asks.
+
+This workflow creates a DEBUG APK for testing, not a Play Store release or production-signed APK. Keep GitHub account credentials private. Never upload database passwords, service-role keys, OTPs or payment secrets.
